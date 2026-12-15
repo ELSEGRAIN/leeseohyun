@@ -1,0 +1,34 @@
+{
+  "works": [
+    {
+      "id": "work-01",
+      "title": "Curiouser and Curiouser!",
+      "file": "Curiouser and Curiouser!.webp",
+      "medium": "painting",
+      "featured": true
+    },
+    {
+      "id": "work-02",
+      "title": "Following the White Rabbit",
+      "file": "Following the White Rabbit.webp",
+      "medium": "painting",
+      "featured": true
+    },
+    {
+      "id": "work-03",
+      "title": "A Mad Tea-Party",
+      "file": "A Mad Tea-Party.webp",
+      "medium": "painting",
+      "featured": true
+    },
+    {
+      "id": "work-04",
+      "title": "Moving Image 01",
+      "file": "2026-12-01 22-21-10.mp4",
+      "medium": "video",
+      "featured": true
+    }
+  ],
+  "exhibitions": [],
+  "texts": []
+}
